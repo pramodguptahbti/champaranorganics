@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#fff0c1"/>
+  <rect x="40" y="40" width="560" height="400" rx="40" fill="#ffffff" stroke="#d7c895" stroke-width="24"/>
+  <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" font-size="48" fill="#6b8a3a" font-family="Arial,Helvetica,sans-serif">Champaran</text>
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="64" fill="#4f6a2c" font-family="Arial,Helvetica,sans-serif" font-weight="700">Turmeric</text>
+</svg>
